@@ -2,11 +2,6 @@
 
 Visual data for chunks are stored client side and then that visual data is passed back into the minecraft renderer. No changes are made to the minecraft rendering engine. Essentially, this mod just tells the renderer to render chunks that it's seen before without checking to see if they've changed first.
 
-<img src="gallery/picture2.png" alt="Rose Glasses gallery picture 2">
-
-<img src="gallery/picture3.png" alt="Rose Glasses gallery picture 3">
-
-
 Cached chunks will be loaded up to `/roseglass distance` starting from the client render distance (the render distance slider in video-settings)
 
 ## Commands (how to set render distance super far)
@@ -41,8 +36,6 @@ This mod will work on multiplayer servers. It is recommended that you have your 
 This is because of how most multiplayer servers do rendering: they will attempt to send a set number of chunks to the client, and then the client chooses which of those chunks to render on screen based on your slider. If your slider is too low, the server will still send updates for the server-set number of chunks around the player and as such Rose Glasses will not render those chunks which can lead to some weird looking rendering.
 
 So if there are gaps around the player on multiplayer, increase your client render distance (the render distance slider in video-settings) until they go away.
-
-<img src="gallery/picture1.png" alt="Rose Glasses gallery picture 1">
 
 ## Setup
 
