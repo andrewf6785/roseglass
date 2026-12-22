@@ -3,7 +3,7 @@
 A Minecraft farsight mod for 1.8.9. Allows the client to store chunk data in memory in order to render non-simulated chunks while they are beyond render distance. Compatible with Optifine, works in multiplayer.
 
 [Setup & Advanced](https://github.com/andrewf6785/roseglass/tree/main/advanced)
-<br>[Download on CurseForge](https://www.curseforge.com/minecraft/mc-mods/rose-glasses/files/all?page=1&pageSize=20&showAlphaFiles=hide)
+<br>[Download on CurseForge](https://www.curseforge.com/minecraft/mc-mods/rose-glasses/files/all?page=1&pageSize=20&showAlphaFiles=hide) (100+ downloads)
 
 <img src="gallery/multiplayer2.png" alt="Rose Glasses gallery multiplayer 2">
 
