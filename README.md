@@ -4,6 +4,7 @@ A Minecraft farsight mod for 1.8.9. Allows the client to store chunk data in mem
 
 [Setup & Advanced](https://github.com/andrewf6785/roseglass/tree/main/advanced)
 <br>[Download on CurseForge](https://www.curseforge.com/minecraft/mc-mods/rose-glasses/files/all?page=1&pageSize=20&showAlphaFiles=hide) (100+ downloads)
+<br>[Releases](https://github.com/andrewf6785/roseglass/releases/tag/0.9.2)
 
 <img src="gallery/multiplayer2.png" alt="Rose Glasses gallery multiplayer 2">
 
